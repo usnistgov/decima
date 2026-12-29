@@ -47,7 +47,7 @@ public class ResultsWalker {
    * @param handler
    *          the handler to visit with each requirement walked
    * @throws AssertionException
-   *           if an error occured while handling each requirement
+   *           if an error occurred while handling each requirement
    */
   public void walk(AssessmentResults results, RequirementHandler handler) throws AssertionException {
     for (BaseRequirementResult baseResult : results.getBaseRequirementResults()) {

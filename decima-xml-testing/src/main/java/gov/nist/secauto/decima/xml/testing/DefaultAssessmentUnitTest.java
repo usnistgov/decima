@@ -139,10 +139,10 @@ class DefaultAssessmentUnitTest
           log.debug("Successful assertion: {}", assertion.toString());
         }
       } catch (AssertionError | AssertionException e) {
-        log.error("An error occured while processing the assertion: " + assertion.toString(), e);
+        log.error("An error occurred while processing the assertion: " + assertion.toString(), e);
         notifier.fireTestFailure(new Failure(assertionDescription, e));
       } catch (Throwable e) {
-        log.error("An unexpected error occured while processing the assertion: " + assertion.toString(), e);
+        log.error("An unexpected error occurred while processing the assertion: " + assertion.toString(), e);
         notifier.fireTestFailure(new Failure(assertionDescription, e));
       }
       notifier.fireTestFinished(assertionDescription);
@@ -170,7 +170,7 @@ class DefaultAssessmentUnitTest
       writer.write(assessmentResults, os);
       os.close();
     } catch (Throwable e) {
-      log.error("An error occured while executing unit test: " + getSourceURI(), e);
+      log.error("An error occurred while executing unit test: " + getSourceURI(), e);
       throw new InitializationError(e);
     }
     log.debug("Completed executing unit test: " + getSourceURI());

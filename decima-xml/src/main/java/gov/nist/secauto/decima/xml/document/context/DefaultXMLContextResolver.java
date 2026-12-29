@@ -56,7 +56,7 @@ public class DefaultXMLContextResolver implements XMLContextResolver {
   }
 
   /**
-   * Constructs a new {@link XMLContextResolver} that resolves resolves {@link XPathContext} instances
+   * Constructs a new {@link XMLContextResolver} that resolves {@link XPathContext} instances
    * and related information based on a paths originating from a provided base XPath that points to
    * the provided element.
    * 

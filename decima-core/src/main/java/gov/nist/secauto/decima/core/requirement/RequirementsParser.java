@@ -38,9 +38,9 @@ public interface RequirementsParser {
    * @param url
    *          the resource containing a set of requirements
    * @param appender
-   *          the manager to publish the requriements to
+   *          the manager to publish the requirements to
    * @throws RequirementsParserException
-   *           if an error occured while loading the requirements
+   *           if an error occurred while loading the requirements
    * @throws URISyntaxException
    *           if the provided URL is invalid
    */

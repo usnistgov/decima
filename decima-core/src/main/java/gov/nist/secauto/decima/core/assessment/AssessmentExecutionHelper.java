@@ -66,7 +66,7 @@ public class AssessmentExecutionHelper {
     } catch (Throwable th) {
       handler.assessmentError(assessment, assessmentTarget, th);
       throw new AssessmentException(
-          "An unexpected error occured while processing the assessment: " + assessment.getName(false), th);
+          "An unexpected error occurred while processing the assessment: " + assessment.getName(false), th);
     }
   }
 

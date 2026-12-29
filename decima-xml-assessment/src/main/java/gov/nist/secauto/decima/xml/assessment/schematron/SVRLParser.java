@@ -64,7 +64,7 @@ public class SVRLParser {
    * @param validate
    *          if {@code true} perform schema validation on the SVRL file
    * @throws JDOMException
-   *           if an error occured while parsing the SVRL file
+   *           if an error occurred while parsing the SVRL file
    * @throws IOException
    *           if an error occurred that prevented the SVRL results from being parsed
    */

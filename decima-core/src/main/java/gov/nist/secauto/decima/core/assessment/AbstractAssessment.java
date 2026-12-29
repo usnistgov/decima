@@ -120,8 +120,8 @@ public abstract class AbstractAssessment<DOC extends Document> implements Assess
     } catch (AssessmentException e) {
       throw e;
     } catch (Throwable e) {
-      log.error("An uncaught error occured", e);
-      throw new AssessmentException("An unknown error occured while executing the assessment", e);
+      log.error("An uncaught error occurred", e);
+      throw new AssessmentException("An unknown error occurred while executing the assessment", e);
     }
   }
 

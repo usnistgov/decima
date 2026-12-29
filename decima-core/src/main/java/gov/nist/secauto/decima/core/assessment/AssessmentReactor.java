@@ -37,7 +37,7 @@ import java.util.Objects;
 import java.util.Queue;
 
 /**
- * Provides a reusable execution environment for executing assessments using a a common set of
+ * Provides a reusable execution environment for executing assessments using a common set of
  * requirements.
  */
 public class AssessmentReactor {

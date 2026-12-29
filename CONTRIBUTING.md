@@ -1,6 +1,6 @@
 # Contributing to the Metaschema Project
 
-This page is for potential contributors to this project. It provides basic information on the project, describes the main ways people can make contributions, explains how to report issues relating to the project and projecta rtifacts, and lists pointers to additional sources of information.
+This page is for potential contributors to this project. It provides basic information on the project, describes the main ways people can make contributions, explains how to report issues relating to the project and project artifacts, and lists pointers to additional sources of information.
 
 ## Project approach
 
@@ -21,7 +21,7 @@ All requests for changes and enhancements to the repository are initiated throug
 * [Defect Report](../../issues/new?template=bug_report.md&labels=bug): Use to report a problem with an existing feature or capability.
 * [Question](../../issues/new?labels=question&template=question.md): Use to ask a question about the project or the contents of the repository.
 
-The project team regularly reviews the open issues, prioritizes their handling, and updates the issue statuses, proving comments on the current status as needed.
+The project team regularly reviews the open issues, prioritizes their handling, and updates the issue statuses, providing comments on the current status as needed.
 
 ## Contributing to this GitHub repository
 
