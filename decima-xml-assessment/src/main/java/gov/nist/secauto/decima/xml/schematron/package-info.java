@@ -24,7 +24,7 @@
  * OF THE RESULTS OF, OR USE OF, THE SOFTWARE OR SERVICES PROVIDED HEREUNDER.
  */
 /**
- * Provides ISO Schematrom compilation and parsing functionality.
+ * Provides ISO Schematron compilation and parsing functionality.
  */
 
 package gov.nist.secauto.decima.xml.schematron;

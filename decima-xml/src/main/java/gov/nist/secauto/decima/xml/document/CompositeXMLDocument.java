@@ -69,7 +69,7 @@ public class CompositeXMLDocument
    * @param templates
    *          a mapping of insertion point labels to documents to insert
    * @throws DocumentException
-   *           if an error occured building the composite document
+   *           if an error occurred building the composite document
    */
   public CompositeXMLDocument(XMLDocument base, Map<String, ? extends XMLDocument> templates) throws DocumentException {
     super(base);

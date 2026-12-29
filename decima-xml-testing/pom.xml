@@ -10,7 +10,7 @@
 	<artifactId>decima-xml-testing</artifactId>
 
 	<name>Decima Framework XML Unit Testing</name>
-	<description>Functionality for performing unit tests of XML content validation requirements implemented using the the Decima Framework.</description>
+	<description>Functionality for performing unit tests of XML content validation requirements implemented using the Decima Framework.</description>
 
 	<distributionManagement>
 		<site>

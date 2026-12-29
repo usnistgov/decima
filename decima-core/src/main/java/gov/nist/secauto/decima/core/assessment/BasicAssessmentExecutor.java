@@ -50,6 +50,6 @@ public class BasicAssessmentExecutor<DOC extends Document>
    */
   public BasicAssessmentExecutor(List<? extends Assessment<DOC>> assessments) {
     super(assessments);
-    ObjectUtil.requireNonEmpty(assessments, "assessments must contain one or more Assesment instance");
+    ObjectUtil.requireNonEmpty(assessments, "assessments must contain one or more Assessment instances");
   }
 }

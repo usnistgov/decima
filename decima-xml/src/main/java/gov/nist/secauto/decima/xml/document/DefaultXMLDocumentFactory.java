@@ -244,7 +244,7 @@ public class DefaultXMLDocumentFactory implements XMLDocumentFactory {
       visitedUrls.push(uri);
       MutableXMLDocument retval = loadURLInternal(url);
       if (!uri.equals(visitedUrls.pop())) {
-        throw new DocumentException("Tracking URLs for cycles has become inconsistant.");
+        throw new DocumentException("Tracking URLs for cycles has become inconsistent.");
       }
 
       return retval;

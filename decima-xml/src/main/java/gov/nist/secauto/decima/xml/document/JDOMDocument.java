@@ -78,7 +78,7 @@ public class JDOMDocument
    * @param saxEngine
    *          the JDOM {@link SAXEngine} to use to parse the document
    * @throws DocumentException
-   *           if an error occured while reading the XML document
+   *           if an error occurred while reading the XML document
    * @throws FileNotFoundException
    *           if the file to be loaded does not exist
    */
@@ -112,7 +112,7 @@ public class JDOMDocument
    * @param saxEngine
    *          the JDOM {@link SAXEngine} to use to parse the document
    * @throws DocumentException
-   *           if an error occured while reading the XML document
+   *           if an error occurred while reading the XML document
    * @throws FileNotFoundException
    *           if the file to be loaded does not exist
    */
@@ -153,7 +153,7 @@ public class JDOMDocument
    * @param saxEngine
    *          the JDOM {@link SAXEngine} to use to parse the document
    * @throws DocumentException
-   *           if an error occured while reading the XML document
+   *           if an error occurred while reading the XML document
    * @throws MalformedURLException
    *           if the original location URL is malformed
    */

@@ -79,10 +79,10 @@ public class OverallAssertion
     ToStringBuilder builder = new ToStringBuilder(this, ToStringStyle.SHORT_PREFIX_STYLE);
     Integer quantifier = getQuantifier();
     if (quantifier == null) {
-      builder.append("quantifer", "ALL");
+      builder.append("quantifier", "ALL");
     } else {
       builder.append("operator", getOperator().toString());
-      builder.append("quantifer", Integer.toString(quantifier));
+      builder.append("quantifier", Integer.toString(quantifier));
     }
     builder.append(getResultStatus());
     return builder.build();

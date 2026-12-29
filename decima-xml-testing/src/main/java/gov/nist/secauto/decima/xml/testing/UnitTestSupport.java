@@ -153,7 +153,7 @@ public abstract class UnitTestSupport implements AssessmentUnitTestBase {
       // log.error("Unable to process template: "+tp.getTemplateURL(), e);
       throw e;
     } catch (Throwable e) {
-      log.error("An unexpected error occured while processing template: " + tp.getBaseTemplateURL(), e);
+      log.error("An unexpected error occurred while processing template: " + tp.getBaseTemplateURL(), e);
       throw e;
     }
 

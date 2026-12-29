@@ -79,7 +79,7 @@ public class AssessmentSAXErrorHandler implements ErrorHandler {
   }
 
   /**
-   * Retieve the document this handler is reporting issues for.
+   * Retrieve the document this handler is reporting issues for.
    * 
    * @return the assessedDocument
    */

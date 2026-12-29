@@ -191,7 +191,7 @@ public class CompiledXPath<T, U extends javax.xml.xpath.XPathFactory>
       return getVariable(localName, Namespace.getNamespace(uri));
     } catch (IllegalArgumentException e) {
       throw new IllegalArgumentException(
-          "Unable to resolve variable " + localName + " in namespace '" + uri + "' to a vaulue.");
+          "Unable to resolve variable " + localName + " in namespace '" + uri + "' to a value.");
     }
   }
 }

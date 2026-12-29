@@ -57,7 +57,7 @@ public class DefaultTemplateProcessor implements TemplateProcessor {
    *          the system id for the document containing this template
    * @param baseTemplateURL
    *          the base template referenced within the current template to use as a starting point for
-   *          tansformation
+   *          transformation
    * @param actions
    *          the actions to perform on the base template
    */
@@ -104,7 +104,7 @@ public class DefaultTemplateProcessor implements TemplateProcessor {
         }
         action.execute(doc);
       } catch (ActionException e) {
-        // log.error("An error occured while executing an action", e);
+        // log.error("An error occurred while executing an action", e);
         throw new DocumentException("Unable to process template", e);
       }
       if (log.isTraceEnabled()) {

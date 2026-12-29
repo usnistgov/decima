@@ -105,7 +105,7 @@ public class AssessmentRunNotifierDecorator implements LoggingHandler {
   @Override
   public <DOC extends Document> void assessmentError(Assessment<? extends DOC> assessment, DOC document, Throwable th) {
     if (log.isDebugEnabled()) {
-      log.error("An error occured during the assessment: " + assessment.getName(false));
+      log.error("An error occurred during the assessment: " + assessment.getName(false));
     }
     getDelegate().fireTestFailure(new Failure(getAssessmentDescription(assessment), th));
   }

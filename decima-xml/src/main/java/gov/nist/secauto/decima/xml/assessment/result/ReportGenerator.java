@@ -234,7 +234,7 @@ public class ReportGenerator {
    * @throws TransformerException
    *           if an error occurred while transforming the results.
    * @throws IOException
-   *           if an error occured while reading or writing one of the files
+   *           if an error occurred while reading or writing one of the files
    */
   public void generate(URL results, File reportOutputFile) throws TransformerException, IOException {
     try (InputStream is = results.openStream()) {

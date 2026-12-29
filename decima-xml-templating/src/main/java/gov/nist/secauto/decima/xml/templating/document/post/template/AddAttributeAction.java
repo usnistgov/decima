@@ -62,7 +62,7 @@ public class AddAttributeAction
    * @param name
    *          the name of the new attribute
    * @param value
-   *          the value of the new attrubute
+   *          the value of the new attribute
    */
   public AddAttributeAction(XPathFactory xpathFactory, String xpath, Map<String, String> prefixToNamespaceMap,
       String namespace, String name, String value) {

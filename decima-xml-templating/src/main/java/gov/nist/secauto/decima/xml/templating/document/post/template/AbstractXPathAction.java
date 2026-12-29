@@ -120,7 +120,7 @@ public abstract class AbstractXPathAction<T> implements XPathAction<T> {
     } catch (IllegalArgumentException e) {
       throw new InvalidXPathActionException("Invalid XPath: " + xpath, e);
     } catch (Throwable e) {
-      throw new InvalidXPathActionException("An unexpected exception occured while processing XPath: " + xpath, e);
+      throw new InvalidXPathActionException("An unexpected exception occurred while processing XPath: " + xpath, e);
     }
     if (results.isEmpty()) {
       throw new NoXPathResultsActionException("No XPath results found for XPath: " + xpath);
